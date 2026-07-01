@@ -11,6 +11,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import wordmark from "../assets/obeeba-wordmark.png.asset.json";
+import markIcon from "../assets/obeeba-mark.png.asset.json";
 
 function NotFoundComponent() {
   return (
@@ -122,11 +124,8 @@ function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link to="/" className="flex items-center gap-2">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-brand-foreground font-display font-bold">
-            o
-          </span>
-          <span className="font-display text-xl font-semibold tracking-tight">obeeba</span>
+        <Link to="/" className="flex items-center gap-2" aria-label="Obeeba home">
+          <img src={wordmark.url} alt="Obeeba" className="h-7 w-auto" />
         </Link>
         <nav className="hidden items-center gap-8 text-sm font-medium md:flex">
           <Link to="/app" className="hover:text-brand" activeProps={{ className: "text-brand" }}>
@@ -155,12 +154,7 @@ function SiteFooter() {
     <footer className="border-t border-border/60 bg-cream">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 md:grid-cols-3">
         <div>
-          <div className="flex items-center gap-2">
-            <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-brand-foreground font-display font-bold">
-              o
-            </span>
-            <span className="font-display text-xl font-semibold">obeeba</span>
-          </div>
+          <img src={markIcon.url} alt="Obeeba" className="h-10 w-auto" />
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
             The bridge between rooms and the people who make what fills them.
           </p>
