@@ -13,21 +13,22 @@ function Index() {
     <>
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute -top-40 left-1/2 h-[600px] w-[900px] -translate-x-1/2 rounded-full opacity-40 blur-3xl"
-          style={{ background: "radial-gradient(closest-side, #E35336 0%, transparent 70%)" }}
-        />
-        <div className="mx-auto max-w-7xl px-6 pt-20 pb-16 md:pt-28 md:pb-24">
+        <div aria-hidden className="aurora" />
+        <div aria-hidden className="pointer-events-none absolute inset-0 grid-fade" />
+        <div className="relative mx-auto max-w-7xl px-6 pt-20 pb-16 md:pt-28 md:pb-24">
           <div className="grid items-center gap-14 md:grid-cols-2">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-xs font-semibold text-brand">
-                <span className="h-1.5 w-1.5 rounded-full bg-brand" />
+              <span className="relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-xs font-semibold text-brand">
+                <span className="relative flex h-1.5 w-1.5">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand opacity-60" />
+                  <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-brand" />
+                </span>
                 Now on TestFlight
+                <span aria-hidden className="absolute inset-0 marquee-shimmer opacity-70" />
               </span>
               <h1 className="mt-5 font-display text-5xl font-semibold leading-[1.02] tracking-tight md:text-7xl">
                 Design the room.<br />
-                <span className="text-brand">Buy the room.</span>
+                <span className="text-shine">Buy the room.</span>
               </h1>
               <p className="mt-6 max-w-lg text-lg text-muted-foreground">
                 Obeeba is the line between you and the people who make your furniture.
@@ -39,13 +40,14 @@ function Index() {
                   href={TESTFLIGHT}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center rounded-full bg-brand px-6 py-3 text-base font-semibold text-brand-foreground transition-opacity hover:opacity-90"
+                  className="group relative inline-flex items-center overflow-hidden rounded-full bg-brand px-6 py-3 text-base font-semibold text-brand-foreground shadow-[0_10px_40px_-10px_rgba(227,83,54,0.6)] transition-all hover:-translate-y-0.5 hover:shadow-[0_16px_50px_-10px_rgba(227,83,54,0.8)]"
                 >
-                  Try on TestFlight
+                  <span className="relative z-10">Try on TestFlight</span>
+                  <span aria-hidden className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
                 </a>
                 <Link
                   to="/demo"
-                  className="inline-flex items-center rounded-full border border-ink/20 bg-background px-6 py-3 text-base font-semibold text-foreground transition-colors hover:bg-cream"
+                  className="inline-flex items-center rounded-full border border-ink/20 bg-background/60 px-6 py-3 text-base font-semibold text-foreground backdrop-blur transition-colors hover:bg-cream"
                 >
                   Request a demo
                 </Link>
@@ -66,7 +68,7 @@ function Index() {
               </dl>
             </div>
             <div className="relative">
-              <div className="overflow-hidden rounded-3xl border border-border/60 shadow-2xl">
+              <div className="glow-ring overflow-hidden rounded-3xl border border-border/60 shadow-2xl">
                 <img
                   src={heroRoom}
                   alt="A warm living room being scanned into a 3D model by Obeeba"
@@ -75,7 +77,7 @@ function Index() {
                   className="h-full w-full object-cover"
                 />
               </div>
-              <div className="absolute -bottom-6 -left-6 hidden rounded-2xl border border-border/60 bg-background p-4 shadow-xl md:block">
+              <div className="float-slow absolute -bottom-6 -left-6 hidden rounded-2xl border border-border/60 bg-background/80 p-4 shadow-xl backdrop-blur md:block">
                 <div className="text-xs font-semibold uppercase tracking-wide text-brand">
                   Scanning
                 </div>
