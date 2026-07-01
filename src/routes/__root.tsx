@@ -11,6 +11,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import wordmark from "../assets/obeeba-wordmark.png.asset.json";
+import markIcon from "../assets/obeeba-mark.png.asset.json";
 
 function NotFoundComponent() {
   return (
