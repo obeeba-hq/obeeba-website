@@ -94,6 +94,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Obeeba — Design the room. Buy the room." },
+      { name: "description", content: "Obeeba reimagines your space with AI-powered room design and shoppable furniture." },
+      { property: "og:description", content: "Obeeba reimagines your space with AI-powered room design and shoppable furniture." },
+      { name: "twitter:description", content: "Obeeba reimagines your space with AI-powered room design and shoppable furniture." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/6e44cb17-353f-41ed-aab2-2176f48ec933/id-preview-19da02c6--8583cc4d-1ddf-4a5d-bf15-976261f35396.lovable.app-1782922147545.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/6e44cb17-353f-41ed-aab2-2176f48ec933/id-preview-19da02c6--8583cc4d-1ddf-4a5d-bf15-976261f35396.lovable.app-1782922147545.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
