@@ -124,11 +124,8 @@ function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link to="/" className="flex items-center gap-2">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-brand-foreground font-display font-bold">
-            o
-          </span>
-          <span className="font-display text-xl font-semibold tracking-tight">obeeba</span>
+        <Link to="/" className="flex items-center gap-2" aria-label="Obeeba home">
+          <img src={wordmark.url} alt="Obeeba" className="h-7 w-auto" />
         </Link>
         <nav className="hidden items-center gap-8 text-sm font-medium md:flex">
           <Link to="/app" className="hover:text-brand" activeProps={{ className: "text-brand" }}>
