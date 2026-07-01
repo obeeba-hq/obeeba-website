@@ -154,12 +154,7 @@ function SiteFooter() {
     <footer className="border-t border-border/60 bg-cream">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 md:grid-cols-3">
         <div>
-          <div className="flex items-center gap-2">
-            <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-brand-foreground font-display font-bold">
-              o
-            </span>
-            <span className="font-display text-xl font-semibold">obeeba</span>
-          </div>
+          <img src={markIcon.url} alt="Obeeba" className="h-10 w-auto" />
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
             The bridge between rooms and the people who make what fills them.
           </p>
