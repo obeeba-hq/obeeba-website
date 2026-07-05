@@ -31,7 +31,7 @@ function Index() {
                 <span className="text-shine">Buy the room.</span>
               </h1>
               <p className="mt-6 max-w-lg text-lg text-muted-foreground">
-                Obeeba is the line between you and the people who make your furniture.
+                obeeba is the line between you and the people who make your furniture.
                 Scan your space in 3D from your phone, redesign it with AI, and shop
                 every piece — real, buyable, straight from the manufacturer.
               </p>
@@ -71,7 +71,7 @@ function Index() {
               <div className="glow-ring overflow-hidden rounded-3xl border border-border/60 shadow-2xl">
                 <img
                   src={heroRoom}
-                  alt="A warm living room being scanned into a 3D model by Obeeba"
+                  alt="A warm living room being scanned into a 3D model by obeeba"
                   width={1600}
                   height={1200}
                   className="h-full w-full object-cover"
@@ -102,7 +102,7 @@ function Index() {
               {
                 n: "01",
                 t: "Scan your room",
-                d: "Point your phone. Obeeba builds an accurate 3D model of your space in under a minute.",
+                d: "Point your phone. obeeba builds an accurate 3D model of your space in under a minute.",
               },
               {
                 n: "02",
@@ -135,7 +135,7 @@ function Index() {
             <div className="overflow-hidden rounded-3xl bg-cream">
               <img
                 src={appPhone}
-                alt="The Obeeba iOS app showing a 3D model of a room being edited"
+                alt="The obeeba iOS app showing a 3D model of a room being edited"
                 width={1200}
                 height={1400}
                 loading="lazy"
@@ -149,7 +149,7 @@ function Index() {
               Your room, your canvas.
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
-              Obeeba isn't a mood board — it's your actual room, rendered in 3D,
+              obeeba isn't a mood board — it's your actual room, rendered in 3D,
               furnished with real inventory you can order today.
             </p>
             <ul className="mt-8 space-y-4">

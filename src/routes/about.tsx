@@ -3,17 +3,17 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Obeeba" },
+      { title: "About — obeeba" },
       {
         name: "description",
         content:
-          "Obeeba connects consumers directly with furniture manufacturers through 3D room scanning and generative AI design.",
+          "obeeba connects consumers directly with furniture manufacturers through 3D room scanning and generative AI design.",
       },
-      { property: "og:title", content: "About Obeeba" },
+      { property: "og:title", content: "About obeeba" },
       {
         property: "og:description",
         content:
-          "The story behind Obeeba — a direct line between rooms and the people who make what fills them.",
+          "The story behind obeeba — a direct line between rooms and the people who make what fills them.",
       },
     ],
   }),
@@ -24,12 +24,12 @@ function About() {
   return (
     <>
       <section className="mx-auto max-w-4xl px-6 py-20 md:py-28">
-        <p className="text-sm font-semibold uppercase tracking-wider text-brand">About Obeeba</p>
+        <p className="text-sm font-semibold uppercase tracking-wider text-brand">About obeeba</p>
         <h1 className="mt-3 font-display text-5xl font-semibold leading-tight md:text-6xl">
           Furniture shopping is broken. We're fixing the middle.
         </h1>
         <p className="mt-6 text-xl text-muted-foreground">
-          Every room is different. Every catalog is the same. Obeeba puts your
+          Every room is different. Every catalog is the same. obeeba puts your
           actual space between the design and the purchase — so what you see is
           what you get.
         </p>
@@ -68,7 +68,7 @@ function About() {
             Request a demo
           </Link>
           <a
-            href="mailto:irene.tang@obeeba.com"
+            href="mailto:contact@obeeba.com"
             className="inline-flex items-center rounded-full border border-ink/20 px-6 py-3 font-semibold hover:bg-cream"
           >
             Say hello

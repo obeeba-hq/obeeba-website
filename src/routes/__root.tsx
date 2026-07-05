@@ -11,8 +11,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import wordmark from "../assets/obeeba-wordmark.png.asset.json";
-import markIcon from "../assets/obeeba-mark.png.asset.json";
+import wordmark from "../assets/obeeba-wordmark.png";
+import markIcon from "../assets/obeeba-mark.png";
 
 function NotFoundComponent() {
   return (
@@ -79,14 +79,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Obeeba — Design the room. Buy the room." },
+      { title: "obeeba — Design the room. Buy the room." },
       {
         name: "description",
         content:
-          "Obeeba turns your phone into a 3D room scanner. Edit, remix with AI, and buy every piece — direct from real furniture manufacturers.",
+          "obeeba turns your phone into a 3D room scanner. Edit, remix with AI, and buy every piece — direct from real furniture manufacturers.",
       },
-      { name: "author", content: "Obeeba" },
-      { property: "og:title", content: "Obeeba — Design the room. Buy the room." },
+      { name: "author", content: "obeeba" },
+      { property: "og:title", content: "obeeba — Design the room. Buy the room." },
       {
         property: "og:description",
         content:
@@ -94,10 +94,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Obeeba — Design the room. Buy the room." },
-      { name: "description", content: "Obeeba reimagines your space with AI-powered room design and shoppable furniture." },
-      { property: "og:description", content: "Obeeba reimagines your space with AI-powered room design and shoppable furniture." },
-      { name: "twitter:description", content: "Obeeba reimagines your space with AI-powered room design and shoppable furniture." },
+      { name: "twitter:title", content: "obeeba — Design the room. Buy the room." },
+      { name: "description", content: "obeeba reimagines your space with AI-powered room design and shoppable furniture." },
+      { property: "og:description", content: "obeeba reimagines your space with AI-powered room design and shoppable furniture." },
+      { name: "twitter:description", content: "obeeba reimagines your space with AI-powered room design and shoppable furniture." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/6e44cb17-353f-41ed-aab2-2176f48ec933/id-preview-19da02c6--8583cc4d-1ddf-4a5d-bf15-976261f35396.lovable.app-1782922147545.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/6e44cb17-353f-41ed-aab2-2176f48ec933/id-preview-19da02c6--8583cc4d-1ddf-4a5d-bf15-976261f35396.lovable.app-1782922147545.png" },
     ],
@@ -130,10 +130,10 @@ function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link to="/" className="flex items-center gap-2" aria-label="Obeeba home">
-          <img src={wordmark.url} alt="Obeeba" className="h-11 w-auto md:h-14" />
+        <Link to="/" className="flex items-center gap-2" aria-label="obeeba home">
+          <img src={wordmark} alt="obeeba" className="h-15 w-auto md:h-15" />
         </Link>
-        <nav className="hidden items-center gap-8 text-sm font-medium md:flex">
+        <nav className="hidden items-center gap-8 text-base font-medium md:flex">
           <Link to="/app" className="hover:text-brand" activeProps={{ className: "text-brand" }}>
             The app
           </Link>
@@ -146,7 +146,7 @@ function SiteHeader() {
         </nav>
         <Link
           to="/demo"
-          className="inline-flex items-center rounded-full bg-brand px-4 py-2 text-sm font-semibold text-brand-foreground transition-opacity hover:opacity-90"
+          className="inline-flex items-center rounded-full bg-brand px-4 py-2 text-base font-semibold text-brand-foreground transition-opacity hover:opacity-90"
         >
           Request a demo
         </Link>
@@ -160,10 +160,7 @@ function SiteFooter() {
     <footer className="border-t border-border/60 bg-cream">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 md:grid-cols-3">
         <div>
-          <img src={markIcon.url} alt="Obeeba" className="h-10 w-auto" />
-          <p className="mt-3 max-w-xs text-sm text-muted-foreground">
-            The bridge between rooms and the people who make what fills them.
-          </p>
+          <img src={markIcon} alt="obeeba" className="h-50 w-auto" />
         </div>
         <div className="text-sm">
           <div className="mb-3 font-semibold">Explore</div>
@@ -178,8 +175,21 @@ function SiteFooter() {
           <div className="mb-3 font-semibold">Get in touch</div>
           <ul className="space-y-2 text-muted-foreground">
             <li>
-              <a href="mailto:irene.tang@obeeba.com" className="hover:text-brand">
-                irene.tang@obeeba.com
+              <a href="mailto:contact@obeeba.com" className="hover:text-brand">
+                Customer Support
+                <span className="block">contact@obeeba.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:vendors@obeeba.com" className="hover:text-brand">
+                Vendor Partnerships
+                <span className="block">vendors@obeeba.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:press@obeeba.com" className="hover:text-brand">
+                Media / Other Inquiries
+                <span className="block">press@obeeba.com</span>
               </a>
             </li>
             <li>
@@ -196,7 +206,7 @@ function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-border/60 py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Obeeba. All rights reserved.
+        © {new Date().getFullYear()} obeeba. All rights reserved.
       </div>
     </footer>
   );

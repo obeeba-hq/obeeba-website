@@ -6,17 +6,17 @@ import { requestDemo } from "../lib/demo.functions";
 export const Route = createFileRoute("/demo")({
   head: () => ({
     meta: [
-      { title: "Request a demo — Obeeba" },
+      { title: "Request a demo — obeeba" },
       {
         name: "description",
         content:
-          "Book a guided demo of the Obeeba app. We'll scan a room with you and generate a design in seconds.",
+          "Book a guided demo of the obeeba app. We'll scan a room with you and generate a design in seconds.",
       },
-      { property: "og:title", content: "Request an Obeeba demo" },
+      { property: "og:title", content: "Request an obeeba demo" },
       {
         property: "og:description",
         content:
-          "See Obeeba in your room. Book a 20-minute walkthrough with the team.",
+          "See obeeba in your room. Book a 20-minute walkthrough with the team.",
       },
     ],
   }),
@@ -37,12 +37,12 @@ function Demo() {
     setStatus("sending");
     try {
       await submit({ data });
-      // mailto fallback so the lead lands directly in Irene's inbox too
-      const subject = encodeURIComponent(`Obeeba demo request — ${data.name}`);
+      // mailto fallback so the lead lands directly in the support inbox too
+      const subject = encodeURIComponent(`obeeba demo request — ${data.name}`);
       const body = encodeURIComponent(
         `Name: ${data.name}\nEmail: ${data.email}\nRole: ${data.role || "—"}\n\n${data.message || ""}`,
       );
-      window.open(`mailto:irene.tang@obeeba.com?subject=${subject}&body=${body}`, "_blank");
+      window.open(`mailto:contact@obeeba.com?subject=${subject}&body=${body}`, "_blank");
       setStatus("sent");
       form.reset();
     } catch (err) {
@@ -55,7 +55,7 @@ function Demo() {
     <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
       <p className="text-sm font-semibold uppercase tracking-wider text-brand">Request a demo</p>
       <h1 className="mt-3 font-display text-5xl font-semibold leading-tight md:text-6xl">
-        See Obeeba in your room.
+        See obeeba in your room.
       </h1>
       <p className="mt-5 text-lg text-muted-foreground">
         A 20-minute walkthrough with the team. We'll scan a real room, generate a
@@ -127,8 +127,8 @@ function Demo() {
 
       <p className="mt-6 text-sm text-muted-foreground">
         Prefer email? Write to{" "}
-        <a href="mailto:irene.tang@obeeba.com" className="text-brand underline">
-          irene.tang@obeeba.com
+        <a href="mailto:contact@obeeba.com" className="text-brand underline">
+          contact@obeeba.com
         </a>
         .
       </p>

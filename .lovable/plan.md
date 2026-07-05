@@ -1,6 +1,6 @@
-# Obeeba Marketing Site — Plan
+# obeeba Marketing Site — Plan
 
-A multi-route marketing site that explains Obeeba (AI room-scanning + shoppable furniture), showcases the app, shares traction, and captures demo signups.
+A multi-route marketing site that explains obeeba (AI room-scanning + shoppable furniture), showcases the app, shares traction, and captures demo signups.
 
 ## Design direction
 
@@ -26,7 +26,7 @@ Each route sets its own `head()` title/description/og.
 ## Sections on `/` (full-width, stacked)
 
 1. **Hero** — Oversized headline "Design the room. Buy the room." Sub: bridge between consumers and furniture manufacturers. Two CTAs: "Try on TestFlight" (→ https://testflight.apple.com/join/yzxSMST4) + "Request a demo".
-2. **What Obeeba does** — 3-step visual: Scan room → Edit & AI-generate designs → Shop real furniture.
+2. **What obeeba does** — 3-step visual: Scan room → Edit & AI-generate designs → Shop real furniture.
 3. **App preview** — Phone mockup + feature bullets (3D scan, free-form edit, generative suggestions, shoppable items).
 4. **Traction** — Big stat block: "15 LOIs from partner manufacturers," "Live on TestFlight," "Early access open." Plus stage/milestone list.
 5. **For manufacturers** — Short pitch + link to /partners.
@@ -48,7 +48,7 @@ Generate 3 images with `imagegen`:
 
 - Tailwind v4 tokens in `src/styles.css` under `@theme` (`--color-brand: #E35336`, etc.).
 - Fonts via `@fontsource/bricolage-grotesque` + `@fontsource/nunito`, imported in `src/start.ts` (client entry).
-- Update `__root.tsx` meta to real Obeeba title/description/OG.
+- Update `__root.tsx` meta to real obeeba title/description/OG.
 - Semantic HTML, single H1 per route, alt text, responsive.
 
 ## Out of scope (ask before adding)

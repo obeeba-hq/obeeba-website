@@ -4,13 +4,13 @@ import workshop from "../assets/partners-workshop.jpg";
 export const Route = createFileRoute("/partners")({
   head: () => ({
     meta: [
-      { title: "Partners — Obeeba" },
+      { title: "Partners — obeeba" },
       {
         name: "description",
         content:
-          "Obeeba works with 15 furniture manufacturers under LOI to bring their catalogs directly into consumers' rooms.",
+          "obeeba works with 15 furniture manufacturers under LOI to bring their catalogs directly into consumers' rooms.",
       },
-      { property: "og:title", content: "Obeeba Partners" },
+      { property: "og:title", content: "obeeba Partners" },
       {
         property: "og:description",
         content:
@@ -32,13 +32,13 @@ function Partners() {
               A new front door for furniture makers.
             </h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              Obeeba plugs your catalog into millions of real rooms. No storefront
+              obeeba plugs your catalog into millions of real rooms. No storefront
               buildout, no ad spend — your inventory shows up inside the customer's
               own space, ready to buy.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="mailto:irene.tang@obeeba.com?subject=Obeeba%20partnership"
+                href="mailto:vendors@obeeba.com?subject=obeeba%20partnership"
                 className="inline-flex items-center rounded-full bg-brand px-6 py-3 font-semibold text-brand-foreground hover:opacity-90"
               >
                 Become a partner
@@ -75,7 +75,7 @@ function Partners() {
             <p className="text-lg text-background/70 md:col-span-2">
               We've signed Letters of Intent with 15 furniture manufacturers spanning
               sofas, casegoods, lighting, and rugs — the coalition that will power
-              the first version of the Obeeba marketplace.
+              the first version of the obeeba marketplace.
             </p>
           </div>
           <div className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
@@ -104,10 +104,10 @@ function Partners() {
         </p>
         <div className="mt-8">
           <a
-            href="mailto:irene.tang@obeeba.com?subject=Obeeba%20partnership"
+            href="mailto:vendors@obeeba.com?subject=obeeba%20partnership"
             className="inline-flex items-center rounded-full bg-brand px-7 py-3.5 font-semibold text-brand-foreground hover:opacity-90"
           >
-            Email Irene
+            Email vendor partnerships
           </a>
         </div>
       </section>

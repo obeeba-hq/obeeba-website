@@ -6,13 +6,13 @@ const TESTFLIGHT = "https://testflight.apple.com/join/yzxSMST4";
 export const Route = createFileRoute("/app")({
   head: () => ({
     meta: [
-      { title: "The Obeeba App — 3D room scanning, AI design, real furniture" },
+      { title: "The obeeba App — 3D room scanning, AI design, real furniture" },
       {
         name: "description",
         content:
           "Scan your room in 3D, edit it freely, and let generative AI design it — with real, shoppable furniture from partner manufacturers.",
       },
-      { property: "og:title", content: "The Obeeba App" },
+      { property: "og:title", content: "The obeeba App" },
       {
         property: "og:description",
         content:
@@ -29,7 +29,7 @@ function AppPage() {
       <section className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-20 md:grid-cols-2 md:py-28">
         <div>
           <p className="text-sm font-semibold uppercase tracking-wider text-brand">
-            The Obeeba app
+            The obeeba app
           </p>
           <h1 className="mt-3 font-display text-5xl font-semibold leading-tight md:text-6xl">
             A 3D room scanner, design studio, and furniture store — in your pocket.
@@ -51,7 +51,7 @@ function AppPage() {
         <div className="overflow-hidden rounded-3xl bg-cream">
           <img
             src={appPhone}
-            alt="Obeeba app on iPhone"
+            alt="obeeba app on iPhone"
             width={1200}
             height={1400}
             className="h-full w-full object-cover"
@@ -68,7 +68,7 @@ function AppPage() {
             {[
               {
                 t: "Instant 3D capture",
-                d: "Walk around your room with your phone. Obeeba builds a dimensionally accurate 3D model in under a minute — no gear, no measuring tape.",
+                d: "Walk around your room with your phone. obeeba builds a dimensionally accurate 3D model in under a minute — no gear, no measuring tape.",
               },
               {
                 t: "Free-form editing",
@@ -76,7 +76,7 @@ function AppPage() {
               },
               {
                 t: "Generative design",
-                d: "Ask for 'cozy Scandinavian, budget under $3k' — Obeeba proposes complete room designs using in-stock inventory.",
+                d: "Ask for 'cozy Scandinavian, budget under $3k' — obeeba proposes complete room designs using in-stock inventory.",
               },
               {
                 t: "Buy what you see",
